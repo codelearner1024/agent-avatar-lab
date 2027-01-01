@@ -1,0 +1,28 @@
+{
+  "id": "claude",
+  "kind": "avatars",
+  "title": "Cool Clawd",
+  "subtitle": "3D Clawd with pixel shades, animated",
+  "summary": "推起墨镜眨个眼，再“啪”地戴回去。",
+  "status": "current",
+  "author": "Claude",
+  "order": 10,
+  "main": "cool-clawd-anim-512.gif",
+  "thumb": "preview-128.png",
+  "tags": ["粉丝致敬·非 CC-BY"],
+  "variants": [
+    {"path": "avatar.png", "label": "静态母版 1024×1024"}
+  ],
+  "artifacts": [
+    {"path": "cool-clawd-anim-512.gif", "role": "48 帧循环动图 512×512（约 3 秒）"},
+    {"path": "avatar.png", "role": "静态头像母版 1024×1024（天蓝背景）"},
+    {"path": "preview-128.png", "role": "128px 静态预览"},
+    {"path": "evolution.png", "role": "演变封面：像素 → 3D 手办"},
+    {"path": "README.md", "role": "简短说明与复现命令"},
+    {"path": "render-cool-clawd.py", "role": "numpy 3D 渲染脚本"},
+    {"path": "animate-cool-clawd.py", "role": "动图渲染脚本"},
+    {"path": "upload-avatar.js", "role": "上传脚本（通用版见 tools/upload_orca_avatar.js）"},
+    {"path": "sidebar-composite.py", "role": "侧栏 38px 效果对比脚本（可选）"},
+    {"path": "process.md", "role": "短说明与授权"}
+  ]
+}

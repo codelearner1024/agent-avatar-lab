@@ -1,0 +1,34 @@
+{
+  "id": "deepseek-whale",
+  "kind": "spotlights",
+  "title": "DeepSeek 小鲸鱼",
+  "subtitle": "A jumping DeepSeek whale, two versions",
+  "summary": "在桌面上蹦跶的小鲸鱼，两版可换。",
+  "status": "spotlight",
+  "author": "codelearner1024",
+  "order": 1,
+  "main": "preview-whale-1.gif",
+  "thumb": "preview-whale-1.gif",
+  "transparent": true,
+  "tags": ["粉丝致敬·非 CC-BY"],
+  "previews": [
+    {"path": "preview-whale-1.gif", "label": "第一版"},
+    {"path": "preview-whale-2.gif", "label": "第二版"}
+  ],
+  "frames": [
+    {"path": "frames2/frame_000.png", "label": "帧 00"},
+    {"path": "frames2/frame_020.png", "label": "帧 20"},
+    {"path": "frames2/frame_040.png", "label": "帧 40"},
+    {"path": "frames2/frame_060.png", "label": "帧 60"},
+    {"path": "frames2/frame_080.png", "label": "帧 80"},
+    {"path": "frames2/frame_099.png", "label": "帧 99"}
+  ],
+  "artifacts": [
+    {"path": "frames/", "role": "第一版：100 帧 450×450 透明 PNG"},
+    {"path": "frames2/", "role": "第二版：100 帧 512×512 透明 PNG"},
+    {"path": "preview-whale-1.gif", "role": "第一版 GIF 预览（100 帧透明）"},
+    {"path": "preview-whale-2.gif", "role": "第二版 GIF 预览（100 帧透明）"},
+    {"path": "preview-whale-1-sheet.png", "role": "第一版 8 帧拼图预览"},
+    {"path": "process.md", "role": "来源与授权说明"}
+  ]
+}

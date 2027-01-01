@@ -1,0 +1,27 @@
+{
+  "id": "wuwei",
+  "kind": "spotlights",
+  "title": "小红熊猫 Wuwei",
+  "subtitle": "A red panda that breathes and waves",
+  "summary": "会呼吸、会挥手的小红熊猫。",
+  "status": "original",
+  "author": "codelearner1024",
+  "order": 2,
+  "main": "wuwei-512.gif",
+  "thumb": "wuwei-512.gif",
+  "transparent": true,
+  "tags": ["原创·CC-BY"],
+  "variants": [
+    {"path": "wuwei-512.webp", "label": "同动画 · 柔边更小体积"},
+    {"path": "wuwei-cover-512.png", "label": "高清封面 512"},
+    {"path": "wuwei-cover-1024.png", "label": "高清封面 1024"}
+  ],
+  "artifacts": [
+    {"path": "wuwei-512.gif", "role": "12 帧 × 180ms 循环动图 512×512（呼吸 + 眨眼 + 挥手，约 2.2 秒）"},
+    {"path": "wuwei-512.webp", "role": "同一段动画的 WebP 版（柔边，体积更小）"},
+    {"path": "wuwei-cover-512.png", "role": "512×512 透明底站姿封面"},
+    {"path": "wuwei-cover-1024.png", "role": "1024×1024 透明底站姿封面"},
+    {"path": "make_wuwei.py", "role": "生成脚本（需原始宠物包帧，numpy + Pillow）"},
+    {"path": "process.md", "role": "来源与授权说明"}
+  ]
+}

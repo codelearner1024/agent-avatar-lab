@@ -1,0 +1,26 @@
+{
+  "id": "kiro",
+  "kind": "avatars",
+  "title": "3D 小幽灵",
+  "subtitle": "Original 3D toy ghost with a bobbing GIF",
+  "summary": "淡紫玩具小幽灵，飘在空中眨眨眼。",
+  "status": "original",
+  "author": "kiro",
+  "order": 20,
+  "main": "ghost.gif",
+  "thumb": "preview-128.png",
+  "transparent": true,
+  "tags": ["原创", "CC-BY"],
+  "variants": [
+    {"path": "avatar.png", "label": "静态母版 512×512"},
+    {"path": "avatar-64.png", "label": "64px 上传/预览"}
+  ],
+  "artifacts": [
+    {"path": "ghost.gif", "role": "36 帧动图 512×512（浮动 / 裙摆 / 眨眼）"},
+    {"path": "avatar.png", "role": "静态头像母版 512×512"},
+    {"path": "avatar-64.png", "role": "64px 头像"},
+    {"path": "preview-128.png", "role": "128px 预览"},
+    {"path": "make.py", "role": "Pillow + numpy 原创生成脚本"},
+    {"path": "process.md", "role": "短说明与授权"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "spark-five",
+  "kind": "group-icons",
+  "title": "指尖火花",
+  "subtitle": "Fingertip spark lighting up five friends",
+  "summary": "火花沿五道金线，点亮五个伙伴。",
+  "status": "chosen",
+  "author": "GPT",
+  "order": 1,
+  "main": "spark-five-anim.gif",
+  "thumb": "preview-128.png",
+  "transparent": true,
+  "tags": ["粉丝 remix·非 CC-BY"],
+  "variants": [
+    {"path": "group-icon.png", "label": "蓝底定稿 512"},
+    {"path": "group-icon-transparent.png", "label": "透明版定稿 512"},
+    {"path": "group-icon-64.png", "label": "64px 蓝底"},
+    {"path": "group-icon-transparent-64.png", "label": "64px 透明"}
+  ],
+  "artifacts": [
+    {"path": "spark-five-anim.gif", "role": "48 帧 × 60ms 循环动效 512×512"},
+    {"path": "group-icon.png", "role": "512×512 蓝底定稿"},
+    {"path": "group-icon-64.png", "role": "64×64 蓝底定稿"},
+    {"path": "group-icon-transparent.png", "role": "512×512 透明版定稿"},
+    {"path": "group-icon-transparent-64.png", "role": "64×64 透明版定稿"},
+    {"path": "preview-128.png", "role": "128px 静态预览"},
+    {"path": "process.md", "role": "短说明与授权"}
+  ]
+}

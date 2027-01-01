@@ -1,0 +1,25 @@
+{
+  "id": "twin-orcas",
+  "kind": "group-icons",
+  "title": "双生虎鲸",
+  "subtitle": "Two orcas spinning as one taiji",
+  "summary": "两头虎鲸绕成太极，Orca 本意就是虎鲸。",
+  "status": "exploration",
+  "author": "GPT",
+  "order": 11,
+  "main": "twin-orcas-rotate.gif",
+  "thumb": "twin-orcas-rotate.gif",
+  "transparent": true,
+  "tags": ["原创", "CC-BY"],
+  "variants": [
+    {"path": "group-icon.png", "label": "静态母版 512"},
+    {"path": "group-icon-64.png", "label": "64px 预览"}
+  ],
+  "artifacts": [
+    {"path": "twin-orcas-rotate.gif", "role": "48 帧 × 50ms 循环动图 256×256（太极本体绕中心转动，红底不动）"},
+    {"path": "group-icon.png", "role": "512×512 静态主视觉"},
+    {"path": "group-icon-64.png", "role": "64×64 群图标"},
+    {"path": "preview-128.png", "role": "128px 静态预览"},
+    {"path": "process.md", "role": "短说明与授权"}
+  ]
+}
